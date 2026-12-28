@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title desc">
+  <title id="title">Pedro Henrique Mesquita — Qualidade de Software</title>
+  <desc id="desc">Automação de testes de interface e API e validação de dados.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3">
+      <stop stop-color="#0c1627"/>
+      <stop offset="1" stop-color="#112a3a"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#9ddce9" opacity=".19"/>
+    </pattern>
+  </defs>
+  <rect width="1080" height="248" rx="20" fill="url(#bg)"/>
+  <rect x="700" y="14" width="360" height="220" fill="url(#dots)"/>
+  <g font-family="Verdana,Arial,sans-serif">
+    <text x="53" y="65" font-size="17" letter-spacing="3" font-weight="bold" fill="#60e8ce">QUALIDADE DE SOFTWARE</text>
+    <text x="50" y="135" font-size="46" font-weight="bold" letter-spacing="-1.5" fill="#f5f9ff">Pedro Henrique Mesquita</text>
+    <text x="53" y="184" font-size="22" fill="#c2d8ea">Automação de testes · Web, APIs e dados</text>
+  </g>
+  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M744 70h84q24 0 24 24v60q0 24 24 24h93M744 178h84q24 0 24-24V94q0-24 24-24h93" stroke="#4a829e"/>
+    <g fill="#102338" stroke="#7dd3fc">
+      <circle cx="744" cy="70" r="12"/><circle cx="744" cy="178" r="12"/>
+      <circle cx="969" cy="70" r="12"/><circle cx="969" cy="178" r="12"/>
+    </g>
+    <circle cx="852" cy="124" r="41" stroke="#5de8cd" fill="#10353d"/>
+    <path d="m833 124 13 13 25-27" stroke="#5de8cd" stroke-width="6"/>
+  </g>
+</svg>
