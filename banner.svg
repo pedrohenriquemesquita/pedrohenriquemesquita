@@ -1,29 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="248" viewBox="0 0 1080 248" role="img" aria-labelledby="title desc">
-  <title id="title">Pedro Henrique Mesquita — Qualidade de Software</title>
-  <desc id="desc">Automação de testes de interface e API e validação de dados.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">Pedro Henrique Mesquita — Qualidade de software</title>
+  <desc id="desc">Três camadas de testes: interface, API e dados.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2=".3">
-      <stop stop-color="#0c1627"/>
-      <stop offset="1" stop-color="#112a3a"/>
+    <radialGradient id="sky" cx=".81" cy=".43" r=".69">
+      <stop stop-color="#16495a"/>
+      <stop offset=".38" stop-color="#0f233b"/>
+      <stop offset="1" stop-color="#090f1f"/>
+    </radialGradient>
+    <linearGradient id="surface" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#50ebd5" stop-opacity=".87"/>
+      <stop offset=".48" stop-color="#237e89" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#0c344f"/>
     </linearGradient>
-    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#9ddce9" opacity=".19"/>
+    <linearGradient id="edge">
+      <stop stop-color="#134452"/><stop offset=".46" stop-color="#1b8a92"/>
+      <stop offset=".5" stop-color="#59e1cd"/><stop offset=".54" stop-color="#0e465f"/>
+      <stop offset="1" stop-color="#0e263d"/>
+    </linearGradient>
+    <pattern id="grid" width="56" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 0 56 32M56 0 0 32" stroke="#6fc5d6" stroke-width=".7" opacity=".19"/>
+      <circle cx="28" cy="16" r="1.4" fill="#7ddced" opacity=".45"/>
     </pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".56" stop-color="white"/></linearGradient>
+    <mask id="mesh"><rect x="568" width="532" height="300" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1100" height="300" rx="24"/></clipPath>
+    <path id="tile" d="M-106 -7 -13 -60Q0 -67 13 -60L106 -7Q118 0 106 7L13 60Q0 67 -13 60L-106 7Q-118 0 -106 -7Z"/>
+    <path id="side" d="M-112 0Q-112 4 -106 7L-13 60Q0 67 13 60L106 7Q112 4 112 0V12Q112 16 106 19L13 72Q0 79 -13 72L-106 19Q-112 16 -112 12Z"/>
   </defs>
-  <rect width="1080" height="248" rx="20" fill="url(#bg)"/>
-  <rect x="700" y="14" width="360" height="220" fill="url(#dots)"/>
-  <g font-family="Verdana,Arial,sans-serif">
-    <text x="53" y="65" font-size="17" letter-spacing="3" font-weight="bold" fill="#60e8ce">QUALIDADE DE SOFTWARE</text>
-    <text x="50" y="135" font-size="46" font-weight="bold" letter-spacing="-1.5" fill="#f5f9ff">Pedro Henrique Mesquita</text>
-    <text x="53" y="184" font-size="22" fill="#c2d8ea">Automação de testes · Web, APIs e dados</text>
-  </g>
-  <g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M744 70h84q24 0 24 24v60q0 24 24 24h93M744 178h84q24 0 24-24V94q0-24 24-24h93" stroke="#4a829e"/>
-    <g fill="#102338" stroke="#7dd3fc">
-      <circle cx="744" cy="70" r="12"/><circle cx="744" cy="178" r="12"/>
-      <circle cx="969" cy="70" r="12"/><circle cx="969" cy="178" r="12"/>
+  <g clip-path="url(#frame)">
+    <rect width="1100" height="300" fill="url(#sky)"/>
+    <rect width="1100" height="300" fill="url(#grid)" mask="url(#mesh)"/>
+    <g transform="translate(882 150)" stroke-linejoin="round">
+      <g fill="none" stroke="#66f6d5" stroke-width="1.5" opacity=".7">
+        <path d="M-92 -62 -154 -97H-210M98 -61 169 -102H228M95 54 163 93H236M-94 54 -167 96H-238"/>
+        <path d="M-112 -50V51M112 -50V51M0 10V110" stroke-dasharray="3 5"/>
+        <g fill="#77ffe0" stroke="none">
+          <circle cx="-210" cy="-97" r="4"/><circle cx="169" cy="-102" r="4"/>
+          <circle cx="163" cy="93" r="4"/><circle cx="-167" cy="96" r="4"/>
+        </g>
+      </g>
+      <g transform="translate(0 50)" stroke="#818cfa" stroke-width="1.8">
+        <use xlink:href="#side" fill="#262d61"/>
+        <use xlink:href="#tile" fill="#344ca0" fill-opacity=".55"/>
+        <use xlink:href="#tile" transform="scale(.8)" fill="none" opacity=".7"/>
+      </g>
+      <g stroke="#6ecfff" stroke-width="1.8">
+        <use xlink:href="#side" fill="#123963"/>
+        <use xlink:href="#tile" fill="#175c96" fill-opacity=".74"/>
+        <use xlink:href="#tile" transform="scale(.8)" fill="none" opacity=".65"/>
+      </g>
+      <g transform="translate(0 -50)">
+        <use xlink:href="#side" fill="url(#edge)" stroke="#44c7b6" stroke-width="1.6"/>
+        <use xlink:href="#tile" fill="url(#surface)" stroke="#86ffe4" stroke-width="2.6"/>
+        <use xlink:href="#tile" transform="scale(.84)" fill="none" stroke="#9effe7" opacity=".46"/>
+        <path d="M-38 0 -12 15 39 -15" fill="none" stroke="#eafff8" stroke-linecap="round" stroke-width="12"/>
+      </g>
     </g>
-    <circle cx="852" cy="124" r="41" stroke="#5de8cd" fill="#10353d"/>
-    <path d="m833 124 13 13 25-27" stroke="#5de8cd" stroke-width="6"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <path d="m57 73 10 10 19-21m-6 19 9-10" stroke="#69f5d6" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="108" y="80" font-size="18" font-weight="700" letter-spacing="3.4" fill="#74f4d6">QUALIDADE DE SOFTWARE</text>
+      <text x="53" y="160" font-size="52" font-weight="700" letter-spacing="-1.9" fill="#f6f9ff">Pedro Henrique Mesquita</text>
+      <text x="56" y="219" font-size="25" fill="#c1d4ea">Automação de testes <tspan fill="#63eed0"> / </tspan> Web, APIs e dados</text>
+    </g>
   </g>
 </svg>

@@ -1,44 +1,36 @@
-![Pedro Henrique Mesquita — Qualidade de Software, automação de testes web, APIs e dados](./banner.svg)
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/pedrohenriquemesquita/pedrohenriquemesquita/main/banner-mobile.svg">
+  <img width="100%" alt="Pedro Henrique Mesquita — Qualidade de software e automação de testes" src="./banner.svg">
+</picture>
 
-Sou o Pedro. Trabalho com **qualidade de software** e automatizo testes de interface e de API em JavaScript. Gosto de começar pela regra de negócio e descobrir qual cenário faria um defeito passar despercebido.
+[**LinkedIn**](https://www.linkedin.com/in/pedro-henrique-dos-santos-mesquita-913431274/) &nbsp;·&nbsp; [**Ver testes de API**](https://github.com/pedrohenriquemesquita/pedrohenriquemesquita/blob/main/reserva.test.cjs)
 
-## Como trabalho
+Sou o Pedro. Trabalho com **QA e automação de testes em JavaScript**. Quando uma operação falha, gosto de investigar duas coisas: o que a pessoa viu na tela e o que mudou nos dados.
 
-- **Web · Cypress e Playwright** — valido jornadas de ponta a ponta e comparo o que aparece na tela com a resposta da API.
-- **APIs · Cypress e Postman** — testo operações de criação, consulta, atualização e exclusão. Verifico o conteúdo da resposta, inclusive quando a rejeição é o comportamento esperado.
-- **Dados · SQL e PostgreSQL** — preparo cenários, confiro o estado dos registros e uso dados sintéticos em demonstrações.
+## A API recusou a reserva. E o estoque?
 
-## Um teste que faz diferença
+Há **8 unidades** disponíveis. Alguém tenta reservar **9**. A API responde `409 Conflict`, como esperado. Se o teste terminar aqui, ele passa mesmo que o sistema tenha zerado o estoque.
 
-Imagine um produto com **8 unidades** em estoque. A regra permite reservar até o saldo disponível. Testar apenas 7 e 9 unidades deixa escapar um erro: o sistema pode estar rejeitando uma reserva de exatamente 8.
+Por isso, depois do `POST /reservas`, faço um `GET /estoque`. A resposta precisa mostrar as mesmas **8 unidades**.
 
 <details>
-<summary><strong>Ver o teste de fronteira em JavaScript</strong></summary>
+<summary><strong>Rodar os 6 cenários e reproduzir o defeito</strong></summary>
 
-O exemplo é independente e usa apenas o Node.js. Salve como `reserva.test.cjs` e execute `node --test reserva.test.cjs`.
+Com Node.js 20 ou superior, baixe [reserva.test.cjs](https://github.com/pedrohenriquemesquita/pedrohenriquemesquita/raw/refs/heads/main/reserva.test.cjs) e execute os comandos na pasta do arquivo. A API roda localmente com dados fictícios, sem instalar pacotes.
 
-```js
-const { test } = require("node:test");
-const assert = require("node:assert/strict");
-
-function podeReservar(saldo, quantidade) {
-  return Number.isInteger(quantidade) && quantidade > 0 && quantidade <= saldo;
-}
-
-const saldo = 8;
-for (const [quantidade, esperado] of [[7, true], [8, true], [9, false], [0, false]]) {
-  test(`Reserva de ${quantidade} com saldo ${saldo}`, () => {
-    assert.equal(podeReservar(saldo, quantidade), esperado);
-  });
-}
+```sh
+node reserva.test.cjs
+node reserva.test.cjs --simular-falha
 ```
 
-Troque `<=` por `<` e rode novamente. Só o teste de 8 unidades deve falhar. Essa falha mostra exatamente qual parte da regra mudou.
+O primeiro comando testa quantidades abaixo, no limite e acima do saldo, além de zero, número negativo e fração. **Os 6 testes passam.**
+
+O segundo ativa um defeito proposital. **Só o caso de 9 unidades falha**: a API ainda devolve `409`, mas a consulta encontra `0` em vez de `8`.
 
 </details>
 
-## Prática de automação
+## Como trabalho
 
-No meu projeto de estudos com Cypress, separei **5 testes de interface e 5 de API**. Na interface, uso `cy.intercept()` para acompanhar as chamadas disparadas pela página. Na API, uso `cy.request()` para testar o serviço diretamente e isolar a origem de uma falha.
-
-Também mantenho um [fork do curso Cypress, do Zero à Nuvem](https://github.com/pedrok123/cypress-do-zero-a-nuvem), da Escola Talking About Testing, como material de estudo.
+- **Web · Cypress e Playwright** — reproduzo a jornada do usuário e comparo o que a tela exibe com a resposta da API.
+- **APIs · Postman e JavaScript** — testo regras de negócio, valores no limite e o efeito de operações recusadas.
+- **Dados · SQL e PostgreSQL** — comparo os registros antes e depois do teste para identificar alterações indevidas.

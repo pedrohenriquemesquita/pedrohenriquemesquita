@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="318" viewBox="0 0 660 318" role="img" aria-labelledby="title">
+  <title id="title">Pedro Henrique Mesquita — Qualidade de software</title>
+  <defs>
+    <radialGradient id="sky" cx=".82" cy=".48" r=".7">
+      <stop stop-color="#16495a"/><stop offset=".48" stop-color="#0f233b"/><stop offset="1" stop-color="#090f1f"/>
+    </radialGradient>
+    <linearGradient id="glass" x2=".5" y2="1">
+      <stop stop-color="#50ebd5"/><stop offset="1" stop-color="#0c344f"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="21" patternUnits="userSpaceOnUse">
+      <path d="M0 0 36 21M36 0 0 21" stroke="#6fc5d6" opacity=".2"/>
+      <circle cx="18" cy="10.5" r="1.3" fill="#7ddced" opacity=".6"/>
+    </pattern>
+  </defs>
+  <rect width="660" height="318" rx="24" fill="url(#sky)"/>
+  <rect x="450" width="210" height="318" rx="24" fill="url(#grid)"/>
+  <g transform="translate(549 155)" stroke-linejoin="round" stroke-width="3">
+    <path d="M-78 37 0 -9 78 37V47L0 93 -78 47Z" fill="#263565" stroke="#929cfa"/>
+    <path d="M-78 37 0 83 78 37" stroke="#929cfa" fill="none"/>
+    <path d="M-78 0 0 -46 78 0V10L0 56 -78 10Z" fill="#164875" stroke="#6ecfff"/>
+    <path d="M-78 0 0 46 78 0" stroke="#6ecfff" fill="none"/>
+    <path d="M-78 -37 0 -83 78 -37V-27L0 19 -78 -27Z" fill="#105363" stroke="#58dcce"/>
+    <path d="M-78 -37 0 -83 78 -37 0 9Z" fill="url(#glass)" stroke="#86ffe4"/>
+    <path d="M-27 -37 -9 -26 27 -47" fill="none" stroke="#eafff8" stroke-linecap="round" stroke-width="9"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="34" y="58" font-size="22" letter-spacing="2.3" fill="#74f4d6">QUALIDADE DE SOFTWARE</text>
+    <text x="31" y="135" font-size="55" letter-spacing="-2" fill="#f6f9ff">Pedro Henrique<tspan x="31" dy="60">Mesquita</tspan></text>
+    <text x="34" y="266" font-size="25" font-weight="400" fill="#c1d4ea">Automação <tspan fill="#63eed0"> / </tspan> Web, APIs e dados</text>
+  </g>
+</svg>
