@@ -3,34 +3,26 @@
   <img width="100%" alt="Pedro Henrique Mesquita — Qualidade de software e automação de testes" src="./banner.svg">
 </picture>
 
-[**LinkedIn**](https://www.linkedin.com/in/pedro-henrique-dos-santos-mesquita-913431274/) &nbsp;·&nbsp; [**Ver testes de API**](https://github.com/pedrohenriquemesquita/pedrohenriquemesquita/blob/main/reserva.test.cjs)
+## Sobre mim
 
-Sou o Pedro. Trabalho com **QA e automação de testes em JavaScript**. Quando uma operação falha, gosto de investigar duas coisas: o que a pessoa viu na tela e o que mudou nos dados.
+Sou o Pedro e trabalho com **qualidade de software (QA)**. Testo aplicações web e APIs, investigo falhas e automatizo os cenários que precisam ser repetidos a cada entrega. Quando encontro um defeito, procuro transformar o caso em um teste que avise se o problema voltar.
 
-## A API recusou a reserva. E o estoque?
+## Competências técnicas
 
-Há **8 unidades** disponíveis. Alguém tenta reservar **9**. A API responde `409 Conflict`, como esperado. Se o teste terminar aqui, ele passa mesmo que o sistema tenha zerado o estoque.
+<img src="./automacao.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp; **Automação web e de APIs** · Cypress, Playwright e Postman
 
-Por isso, depois do `POST /reservas`, faço um `GET /estoque`. A resposta precisa mostrar as mesmas **8 unidades**.
+<img src="./dados.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp; **Programação e dados** · JavaScript, Node.js, SQL e PostgreSQL
 
-<details>
-<summary><strong>Rodar os 6 cenários e reproduzir o defeito</strong></summary>
+<img src="./versoes.svg" width="22" height="22" align="absmiddle" alt=""> &nbsp; **Controle de versão** · Git, GitHub e GitLab
 
-Com Node.js 20 ou superior, baixe [reserva.test.cjs](https://github.com/pedrohenriquemesquita/pedrohenriquemesquita/raw/refs/heads/main/reserva.test.cjs) e execute os comandos na pasta do arquivo. A API roda localmente com dados fictícios, sem instalar pacotes.
+Faço testes funcionais, exploratórios, de regressão e de ponta a ponta (E2E).
 
-```sh
-node reserva.test.cjs
-node reserva.test.cjs --simular-falha
-```
+## Projetos em destaque
 
-O primeiro comando testa quantidades abaixo, no limite e acima do saldo, além de zero, número negativo e fração. **Os 6 testes passam.**
+**[Fluxo.QA — Laboratório de regressão](https://github.com/pedrohenriquemesquita/fluxo-qa)**  
+Desenvolvi uma ferramenta que compara duas versões de uma regra de negócio. O painel mostra qual dos sete testes detectou a mudança e coloca o resultado esperado ao lado do obtido.
 
-O segundo ativa um defeito proposital. **Só o caso de 9 unidades falha**: a API ainda devolve `409`, mas a consulta encontra `0` em vez de `8`.
+**[Projeto QA Júnior — Automação com Cypress](https://github.com/pedrohenriquemesquita/processoSenffQaJunior)**  
+Automatizei cinco testes de interface e cinco de API com Cypress. O projeto também inclui exercícios de SQL com PostgreSQL.
 
-</details>
-
-## Como trabalho
-
-- **Web · Cypress e Playwright** — reproduzo a jornada do usuário e comparo o que a tela exibe com a resposta da API.
-- **APIs · Postman e JavaScript** — testo regras de negócio, valores no limite e o efeito de operações recusadas.
-- **Dados · SQL e PostgreSQL** — comparo os registros antes e depois do teste para identificar alterações indevidas.
+[![Fale comigo no LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/pedro-henrique-dos-santos-mesquita-913431274/)
