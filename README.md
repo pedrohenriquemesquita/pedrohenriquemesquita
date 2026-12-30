@@ -25,4 +25,4 @@ Desenvolvi uma ferramenta que compara duas versões de uma regra de negócio. O 
 **[Projeto QA Júnior — Automação com Cypress](https://github.com/pedrohenriquemesquita/processoSenffQaJunior)**  
 Automatizei cinco testes de interface e cinco de API com Cypress. O projeto também inclui exercícios de SQL com PostgreSQL.
 
-[![Fale comigo no LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/pedro-henrique-dos-santos-mesquita-913431274/)
+[![Fale comigo no LinkedIn](./linkedin.svg)](https://www.linkedin.com/in/pedrohenriquemesquita/)
